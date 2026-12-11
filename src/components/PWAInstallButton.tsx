@@ -124,10 +124,10 @@ export const PWAInstallCard: React.FC = () => {
 
         <div className="p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
           <span className="font-body text-label-sm text-light-on-surface dark:text-dark-on-surface">
-            Need a downloadable .apk file?
+            Build an Android APK in Android Studio
           </span>
           <p className="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-            CampusMate AI is a PWA ready for Android packaging. Copy your live app link and paste it into PWABuilder (pwabuilder.com) or Bubblewrap to generate a signed Android APK.
+            Open the included <strong>android/</strong> folder in Android Studio and select <strong>Build &gt; Build APK(s)</strong>, or paste your live app link into PWABuilder (pwabuilder.com).
           </p>
           <button
             type="button"

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Graduation cap mortarboard centered in 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,32L28,44.5L54,57L80,44.5Z" />
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M37,52.5V65.5C37,70.5 44.5,75 54,75C63.5,75 71,70.5 71,65.5V52.5L54,60.8Z" />
+    <!-- Tassel & AI Sparkle -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M75.5,45.5H78.8V65H75.5Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M77.15,63.5A3.2,3.2 0,1 1,77.14 69.9A3.2,3.2 0,1 1,77.15 63.5Z" />
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M71,28L72.8,32.2L77,34L72.8,35.8L71,40L69.2,35.8L65,34L69.2,32.2Z" />
+</vector>
