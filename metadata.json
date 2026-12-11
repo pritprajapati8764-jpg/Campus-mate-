@@ -1,0 +1,6 @@
+{
+  "name": "CampusMate AI",
+  "description": "AI-powered study companion for everyone with note breakdowns, beginner-friendly tutor chat, subject vault, exam prep hub, and study planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
